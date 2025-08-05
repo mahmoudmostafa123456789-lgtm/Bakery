@@ -1,0 +1,502 @@
+*{
+    margin: 0;
+}
+
+body , html{
+    overflow-x: hidden;
+}
+.section_one{
+    background-image: url(drew-coffman-1872.jpg);
+    background-size:cover;
+    width: 100%;
+    height:900px;
+    opacity: 1;
+    position: relative;
+    
+}
+
+.section_one .nav {
+    display: flex;
+    height: fit-content;
+    width: 100%;
+    
+    background-color:rgb(0, 0, 0,0.1);
+    position: fixed;
+    
+}
+
+
+
+
+.section_one .nav .logo {
+    padding: 20px 5%;
+}
+.section_one .nav .logo img{
+    width: 200px;
+    height: 50px;
+    
+}
+.section_one .nav .nav_content {
+    margin-left: 30%;
+    margin-top: 3%;
+}
+.section_one .nav .nav_content ul {
+    display: flex;
+
+}
+.section_one .nav .nav_content ul li {
+    list-style: none;
+    
+
+}
+.section_one .nav .nav_content ul li a {
+    text-decoration: none;
+    color: white;
+    padding-left: 30px;
+    font-size: 2.5vmin;
+    transition: 0.5;
+}
+.section_one .nav .nav_content ul li a:hover {
+    color: #8e7754;
+}
+
+
+.section_one .sec1 {
+    color: white;
+    text-align: center;
+    padding-top: 25%;
+   
+}
+.section_one .sec1 .txt1{
+    font-size: 3vmin;
+    padding-top: 30px;
+}
+.section_one .sec1 h1{
+    font-size:7vmin;
+    padding-top: 20px;
+    
+    
+}
+
+.section_one .sec1 .txt2{
+    font-size:3vmin ;
+    padding-top: 30px;
+    
+
+}
+.section_one .sec1 .txt3{
+    font-size:3vmin ;
+    padding-top: 30px;
+    
+}
+.section_one .sec1 .btn1{
+    width: 150px;
+    height: 50px;
+    font-size: 2vmin;
+    margin-top: 30px;
+    background-color: #8e7754;
+    color: white;
+    border: none;
+    transition: 0.5;
+}
+.section_one .sec1 .btn1:hover{
+    background-color: white;
+    color: black;
+}
+.section_one .sec1 .btn2{
+    width: 150px;
+    height: 50px;
+    font-size: 2vmin;
+    margin-top: 20px;
+    color: white;
+    background-color: transparent;
+    border: solid white;
+    transition: 0.5;
+
+}
+.section_one .sec1 .btn2:hover {
+    background-color: white;
+    color: black;
+}
+
+.section_two{
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+}
+.section_two .pic2 img {
+    width: 580px; ;
+    /* height: 560px; */
+}
+.section_two .sec1 h2{
+    font-size: 7vmin;
+    padding-top: 50px;
+
+}
+.section_two .sec1 .txt1 {
+    padding-top: 20px;
+    font-size: 3vmin;
+}
+.section_two .sec1 .sec2 {
+    display: flex;
+    margin-top: 35px;
+}
+.section_two .sec1 .sec2 img {
+    width: 50px;
+    
+
+}
+.section_two .sec1 .sec2 p {
+    font-size:3vmin;
+    padding-left: 20px;
+    padding-top: 10px;
+
+}
+
+.section_three {
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-around;
+    background-color: #f8f8f8 ;
+    width: 100%;
+    height: 600px;
+}
+.section_three .content {
+    margin-top:20% ;
+}
+.section_three .content h2{
+    font-size:7vmin;
+    
+}
+.section_three .content p{
+    padding-top: 20px;
+    font-size: 2vmin;
+    opacity: 45%;
+}
+.section_three .pic3{
+    margin: 50px;
+}
+.section_three .pic3 img {
+    width: 600px;
+    /* height:500px ; */
+    
+}
+
+.section_four {
+
+    margin-top: 100px;
+}
+.section_four .content{
+    text-align: center;
+}
+.section_four .content h2 {
+    font-size:7vmin;
+    padding-bottom: 20px;
+}
+.section_four .content p {
+    font-size: 2vmin;
+    opacity: 40%;
+    padding-bottom: 70px;
+}
+.section_four .pics {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+}
+.section_four .pics .sec1{
+    width: 30%;
+}
+
+.section_four .pics .sec1 img {
+    width: 400px;
+}
+.section_four .pics .sec1 h3{
+    padding: 10px 0;
+    font-size: 3vmin;
+
+}
+.section_four .pics .sec1 p{
+    opacity: 80%;
+    font-size:2vmin ;
+    
+}
+
+.section_five{
+    margin-top: 80px;
+    background-color: #f8f8f8;
+    display: flex;
+    height: 700px;
+    
+}
+.section_five .content{
+    width: 40%;
+    text-align: left;
+    margin-left: 50px;
+}
+.section_five .content h2 {
+    font-size: 6vmin;
+    padding-top: 80px;
+}
+.section_five .content .txt1{
+    font-size: 2.5vmin;
+    opacity: 80%;
+    padding: 20px 0;
+    
+}
+.section_five .content .pic{
+    display: flex;
+    align-items: center;
+}
+.section_five .content .pic img  {
+    width: 40px;
+    padding-top: 30px;
+}
+.section_five .content .pic p{
+    font-size: 2.5vmin;
+    opacity: 80%;
+    padding-left: 20px;
+    padding-top: 15px;
+}
+
+.section_five .map{
+    margin-top: 50px;
+    
+}
+.section_five .map iframe{
+    height: 600px;
+}
+.line{
+    height: 1px;
+    width: 100%;
+    background-color: white;
+    opacity: 50%;
+}
+
+
+.section_six .row{
+    background-color:  #403d38;
+    display: flex;
+    justify-content: space-around;
+    padding-bottom: 50px;
+    color: whitesmoke;
+}
+
+.section_six .row .col{
+    width: 20%;
+}
+.section_six .row .col h3{
+    font-size: 3vmin;
+    padding-top: 50px;
+}
+.section_six .row .col .txt1{
+    padding-top: 20px;
+    font-size: 2.5vmin;
+}
+.section_six .row .col .txt2{
+    padding-top: 20px;
+    font-size: 2.5vmin;
+}
+.section_six .row .col p{
+    opacity: 50%;
+}
+.section_six .row .col .sec2{
+    margin-top: 20px;
+}
+.section_six .row .col .sec2 .sec{
+    display: flex;
+    padding: 10px 0;
+}
+.section_six .row .col .sec2 img{
+    width: 20px;
+    opacity: 50%;
+}
+.section_six .row .col .sec3{
+    margin-top: 20px;
+}
+.section_six .row .col .sec3 img{
+    width: 20px;
+    opacity: 50%;
+    
+}
+.section_six .row .col .sec3 .sec{
+    display: flex;
+    padding: 10px 0;
+}
+.section_six .row .col .sec4{
+    margin-top: 20px;
+}
+.section_six .row .col .sec4 img{
+    width: 20px;
+    opacity: 50%;
+    padding-right: 10px;
+}
+.section_six .row .col .sec4 .sec{
+    display: flex;
+    padding: 10px 0;
+}
+
+.section_six .row .col .sec4 .sec a{
+    text-decoration: none;
+    color: whitesmoke;
+}
+
+.section_seven{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #353330 ;
+    color: whitesmoke;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+.section_seven img{
+    padding: 20px 0;
+}
+.section_seven p{
+    padding: 20px 0;
+    font-size: 3vmin;
+    opacity: 50%;
+}
+.section_seven .icon a {
+    text-decoration: none;
+    color: whitesmoke ;
+    opacity: 50%;
+    
+}
+.section_seven .icon a li{
+    width: 30px;
+
+}
+
+
+
+
+
+
+@media screen   and (max-width:750px) {
+    .section_one{
+        background-size: contain;
+        background-repeat: no-repeat;
+
+    }
+    .section_one .nav .logo{
+        /* padding: 10px 2.5%; */
+        position: absolute;
+        top: -15px;
+        left: 0px;
+    }
+    .section_one .nav .logo img {
+        width: 90%;
+        height: 35px;
+    }
+    .section_one .nav .nav_content {
+        position: relative;
+        top: 0;
+        right: 30px;
+
+    }
+    .section_one .nav .nav_content ul li a{
+        
+        padding-left: 12px;
+    }
+    .section_one .sec1{
+        padding-top: 15%;
+    }
+    .section_one .sec1 .txt1{
+        
+        padding-top: 10px;
+    }
+    .section_one .sec1 h1{
+        
+        padding-top: 10px;
+    }
+    .section_one .sec1 .txt2{
+        
+        padding-top: 10px;
+    }
+    .section_one .sec1 .txt3{
+        
+        padding-top: 10px;
+    }
+    .section_one .sec1 .btn1{
+        width: 100px;
+        height: 30px;
+        
+        margin-top: 10px;
+    }
+    .section_one .sec1 .btn2{
+        width: 100px;
+        height: 30px;
+        
+        margin-top: 10px;
+    }
+
+
+
+
+    /* section two */
+    .section_two{
+        flex-direction: column;
+        margin-left: 5%;
+        margin-top: -100%;
+        
+    }
+    .section_two .pic2 img{
+        max-width: 70%;
+    }
+
+
+    /* section three */
+    .section_three{
+        flex-direction: column;
+        padding-left: 5%;
+        margin-bottom: 70%;
+        
+    }
+    .section_three .pic3 img{
+        max-width: 90%;
+    }
+
+    /* section four */
+    .section_four .pics{
+        flex-direction: column;
+        margin-left: 10%;
+        
+        
+    }
+    .section_four .pics .sec1 {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+    .section_four .pics .sec1 img{
+        width: 80%;
+    }
+
+    /* section five */
+    .section_five{
+        flex-direction: column;
+        margin-bottom: 700px;
+
+
+    }
+    .section_five .map iframe{
+        width: 90%;
+        margin-left: 5%;
+    }
+
+    /* section six */
+    .section_six .row{
+        flex-direction: column;
+    }
+    .section_six .row .col{
+        width: 90%;
+        padding-left: 15px;
+    }
+    body , html{
+    overflow-x: hidden;
+    }
+
+
+}
